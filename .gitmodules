@@ -1,0 +1,3 @@
+[submodule "research/SAPID-Search"]
+	path = research/SAPID-Search
+	url = https://github.com/conkerzltd/SAPID-Search.git
